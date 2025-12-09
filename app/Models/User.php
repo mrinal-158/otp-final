@@ -24,7 +24,9 @@ class User extends Authenticatable implements JWTSubject
         'password',
         'otp', 
         'otp_expires_at', 
-        'is_verified'
+        'is_verified',
+        'forgot_password_otp',
+        'forgot_password_otp_expires_at',
     ];
 
     /**
